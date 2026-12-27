@@ -1,20 +1,12 @@
 class Solution {
     public int findSpecialInteger(int[] arr) {
-        
-        int count = 0;
-        int num = arr[0];
+        int n = arr.length;
 
-        int []freq = new int[100001];
-        for(int n : arr){
-            freq[n]++;
-        }
-
-        for(int i=0; i<freq.length; i++){
-            if(freq[i]>count){
-                count = freq[i];
-                num = i;
+        for(int i=0; i<n; i++){
+            if(arr[i] == arr[i+(n/4)]){
+                return arr[i];
             }
         }
-        return num;
+        return -1;
     }
 }
