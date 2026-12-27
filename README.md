@@ -317,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0175-combine-two-tables](https://github.com/gitanjalitripathi03/LEETCODE-QUESTIONS/tree/main/0175-combine-two-tables/) | Easy |
 | [0596-classes-with-at-least-5-students](https://github.com/gitanjalitripathi03/LEETCODE-QUESTIONS/tree/main/0596-classes-with-at-least-5-students/) | Easy |
 | [0620-not-boring-movies](https://github.com/gitanjalitripathi03/LEETCODE-QUESTIONS/tree/main/0620-not-boring-movies/) | Easy |
 <!---LeetCode Topics End-->
