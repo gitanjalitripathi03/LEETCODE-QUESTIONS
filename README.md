@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/gitanjalitripathi03/LEETCODE-QUESTIONS/tree/main/0009-palindrome-number/) | Easy |
 | [0012-integer-to-roman](https://github.com/gitanjalitripathi03/LEETCODE-QUESTIONS/tree/main/0012-integer-to-roman/) | Medium |
 | [0069-sqrtx](https://github.com/gitanjalitripathi03/LEETCODE-QUESTIONS/tree/main/0069-sqrtx/) | Easy |
+| [0172-factorial-trailing-zeroes](https://github.com/gitanjalitripathi03/LEETCODE-QUESTIONS/tree/main/0172-factorial-trailing-zeroes/) | Medium |
 | [0319-bulb-switcher](https://github.com/gitanjalitripathi03/LEETCODE-QUESTIONS/tree/main/0319-bulb-switcher/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/gitanjalitripathi03/LEETCODE-QUESTIONS/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/gitanjalitripathi03/LEETCODE-QUESTIONS/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
